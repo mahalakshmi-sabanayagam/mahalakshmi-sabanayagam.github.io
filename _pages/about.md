@@ -39,8 +39,16 @@ blockquote {
 }
 </style>
 
-<!-- Top 5 only -->
+<!-- Top few only -->
 <table>
+  <tr>
+        <td>Dec 14, 2026</td>
+        <td>Excited to give a invited talk at <a href="https://kips-lab.github.io/fimi-downunder/"> Workshop on Functional Inference and Machine Intelligence </a> at Adelaide! </td>
+  </tr>
+  <tr>
+        <td>Dec 11, 2026</td>
+        <td>Excited to give a contributed talk at <a href="https://www.sydney.edu.au/science/schools/school-of-mathematics-and-statistics/research/computational-techniques-and-applications-conference-2026.html"> Computational Techniques and Application Conference (CTAC 2026) </a> at Sydney! </td>
+  </tr>
   <tr>
         <td>Nov 12, 2026</td>
         <td>Awarded the <strong>Best Paper of the Year 2026</strong> for <a href="https://arxiv.org/pdf/2412.00537">Exact Certification of (Graph) Neural Networks Against Label Poisoning</a> from Munich Data Science Institute 🏆 </td>
@@ -111,5 +119,85 @@ blockquote {
       <td>Nov 4, 2024</td>
       <td>Won 3rd prize in EMCR talk at <em><a href="https://www.anu.edu.au/events/ai-in-science">AI in Science Conference 2024</a></em>, Canberra, Australia 🏆</td>
     </tr>
+  </table>
+</details>
+
+<details>
+  <summary style="cursor:pointer; margin-top: 0.5rem;">
+    <strong>Talks</strong>
+  </summary>
+
+  <style>
+  .talks-table,
+  .talks-table td {
+    border: none;
+  }
+  .talks-table td {
+    vertical-align: top;
+  }
+  .talks-table td:first-child {
+    white-space: nowrap;
+  }
+  </style>
+
+  <table class="talks-table" aria-labelledby="talks">
+    <tbody>
+      <tr>
+        <td><time datetime="2026-12-14">Dec 14, 2026</time></td>
+        <td><em>Optimizer Geometry Sets the Pace: Spectral Learning Dynamics in Matrix Factorization</em> at Workshop on Functional Inference and Machine Intelligence, Adelaide, Australia</td>
+      </tr>
+      <tr>
+        <td><time datetime="2026-12-11">Dec 11, 2026</time></td>
+        <td><em>Optimizer Geometry Sets the Pace: Spectral Learning Dynamics in Matrix Factorization</em> at Computational Techniques and Application Conference, Sydney, Australia</td>
+      </tr>
+      <tr>
+        <td><time datetime="2025-05-15">May 15, 2025</time></td>
+        <td><em>Generalization Certificates for Adversarially Robust Bayesian Linear Regression</em> at Advances in post-Bayesian methods workshop, UCL, London, U.K.</td>
+      </tr>
+      <tr>
+        <td><time datetime="2025-02-21">Feb 21, 2025</time></td>
+        <td><em>Certifying (Graph) Neural Networks against Data Poisoning using the Neural Tangent Kernel</em> at Understanding Generalization in Deep Learning workshop at Raitenhaslach, Germany</td>
+      </tr>
+      <tr>
+        <td><time datetime="2024-11-13">Nov 13, 2024</time></td>
+        <td><em>Robustness Certificates for (Graph) Neural Networks against Data Poisoning</em> at SACT seminar at Algorithms group University of Sydney</td>
+      </tr>
+      <tr>
+        <td><time datetime="2024-10-30">Oct 30, 2024</time></td>
+        <td><em>Exact Certification of (Graph) Neural Networks against Label Poisoning</em> at StatML seminar at Data61, CSIRO</td>
+      </tr>
+      <tr>
+        <td><time datetime="2024-10-17">Oct 17, 2024</time></td>
+        <td><em>Exact Certification of (Graph) Neural Networks against Label Poisoning</em> at Math seminar at University of Sydney</td>
+      </tr>
+      <tr>
+        <td><time datetime="2024-09-12">Sep 12, 2024</time></td>
+        <td><em>Provable robustness of (graph) neural networks against data poisoning</em> at FunML seminar at Data61, CSIRO Sydney</td>
+      </tr>
+      <tr>
+        <td><time datetime="2024-07-18">Jul 18, 2024</time></td>
+        <td><em>Provable robustness of (graph) neural networks against data poisoning and backdoor attacks</em> at MDSI Focus Topic Interconnect seminar</td>
+      </tr>
+      <tr>
+        <td><time datetime="2023-11-28">Nov 28, 2023</time></td>
+        <td><em>AI4BuildingESG Breaking into the Black Box of ESG in the Building Sector: A Machine Learning Approach</em> at Georg Nemetschek Institute General Assembly</td>
+      </tr>
+      <tr>
+        <td><time datetime="2023-05-02">May 2, 2023</time></td>
+        <td><em>Understanding Graph Neural Networks through Neural Tangent Kernel</em> at Grad seminar, New York University</td>
+      </tr>
+      <tr>
+        <td><time datetime="2023-03-02">Mar 2, 2023</time></td>
+        <td><em>Understanding Graph Neural Networks through Neural Tangent Kernel</em> at 2nd ASCAI Workshop (Active and batch Segmentation, Clustering, and seriation: toward unified foundations in AI), held at TU Munich</td>
+      </tr>
+      <tr>
+        <td><time datetime="2022-04-11">Apr 11, 2022</time></td>
+        <td><em>Unsupervised and Semi-Supervised Learning on Graphs</em> at Ruhr-Universität Bochum</td>
+      </tr>
+      <tr>
+        <td><time datetime="2022-02-14">Feb 14, 2022</time></td>
+        <td><em>New Insights into Graph Convolutional Networks using Neural Tangent Kernels</em> at Oberseminar dynamics, Department of Mathematics, TU Munich</td>
+      </tr>
+    </tbody>
   </table>
 </details>
