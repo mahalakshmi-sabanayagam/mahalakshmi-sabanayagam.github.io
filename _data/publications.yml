@@ -96,7 +96,7 @@ publications:
 
   - year: 2024
     title: "Kernels, Data & Physics"
-    topics: [foundations]
+    topics: [foundations, chapters-lecture-notes]
     authors: 'Francesco Cagnetta, Deborah Oliveira, <strong>Mahalakshmi Sabanayagam</strong>, Nikolaos Tsilivis, Julia Kempe'
     venues:
       - label: "JSTAT 2024"
@@ -233,6 +233,22 @@ publications:
 
 
 preprints:
+
+  - title: "Optimizer Geometry Sets the Pace: Spectral Learning Dynamics in Matrix Factorization"
+    topics: [foundations]
+    authors: '<strong>Mahalakshmi Sabanayagam</strong>, Simon Lucey'
+    links:
+      - label: "Paper"
+        url: "https://arxiv.org/pdf/2610.04249"
+        icon: "fas fa-file-alt"
+
+  - title: "Different Statistical Perspectives for Understanding Generalisation in Graph Neural Networks"
+    topics: [foundations, spectral-graph-theory, chapters-lecture-notes]
+    authors: 'Nil Ayday, <strong>Mahalakshmi Sabanayagam</strong>, Debarghya Ghoshdastidar'
+    links:
+      - label: "Paper"
+        url: "https://arxiv.org/pdf/2605.25452"
+        icon: "fas fa-file-alt"
 
   - title: "Exact Generalisation Error Exposes Benchmarks Skew Graph Neural Networks Success (or Failure)"
     topics: [foundations, spectral-graph-theory]

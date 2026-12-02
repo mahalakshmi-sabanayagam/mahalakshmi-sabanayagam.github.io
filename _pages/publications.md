@@ -13,6 +13,7 @@ author_profile: true
     <button class="pub-filter" type="button" data-topic="ai-safety" aria-pressed="false">AI Safety</button>
     <button class="pub-filter" type="button" data-topic="efficiency" aria-pressed="false">Efficiency</button>
     <button class="pub-filter" type="button" data-topic="spectral-graph-theory" aria-pressed="false">Spectral Graph Theory</button>
+    <button class="pub-filter" type="button" data-topic="chapters-lecture-notes" aria-pressed="false">Chapters / Lecture notes</button>
   </div>
   <div class="screen-reader-text" role="status" data-publication-status></div>
 
