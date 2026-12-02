@@ -7,19 +7,29 @@ author_profile: true
 
 <div class="publications-page">
 
+  <div class="pub-filters" role="group" aria-label="Filter publications by topic" hidden>
+    <button class="pub-filter" type="button" data-topic="all" aria-pressed="true">All</button>
+    <button class="pub-filter" type="button" data-topic="foundations" aria-pressed="false">Foundations</button>
+    <button class="pub-filter" type="button" data-topic="ai-safety" aria-pressed="false">AI Safety</button>
+    <button class="pub-filter" type="button" data-topic="efficiency" aria-pressed="false">Efficiency</button>
+    <button class="pub-filter" type="button" data-topic="spectral-graph-theory" aria-pressed="false">Spectral Graph Theory</button>
+  </div>
+  <div class="screen-reader-text" role="status" data-publication-status></div>
+
   <p class="pub-note"><sup>*</sup> Equal contribution</p>
+  <p data-publication-empty hidden>No publications match this topic.</p>
 
   {% assign grouped_publications = site.data.publications.publications | group_by: "year" %}
 
   {% for group in grouped_publications %}
-    <section class="pub-year-section">
+    <section class="pub-year-section" data-publication-group>
 
       <h2 class="pub-year">{{ group.name }}</h2>
 
       <div class="pub-list">
         {% for pub in group.items %}
 
-          <article class="publication-card">
+          <article class="publication-card" data-publication-topics="{{ pub.topics | join: ' ' | escape }}">
 
             <h3 class="pub-title">
               {{ pub.title }}
@@ -86,14 +96,14 @@ author_profile: true
   {% endfor %}
 
 
-  <section class="pub-preprints">
+  <section class="pub-preprints" data-publication-group>
 
     <h2 class="pub-section-title">Preprints</h2>
 
     <div class="pub-list">
       {% for pub in site.data.publications.preprints %}
 
-        <article class="publication-card publication-card--preprint">
+        <article class="publication-card publication-card--preprint" data-publication-topics="{{ pub.topics | join: ' ' | escape }}">
 
           <h3 class="pub-title">
             {{ pub.title }}
@@ -137,3 +147,5 @@ author_profile: true
   </section>
 
 </div>
+
+<script src="{{ '/assets/js/publication-filters.js' | relative_url }}" defer></script>

@@ -1,6 +1,7 @@
 publications:
   - year: 2026
     title: "The Quantization Benefits of Residual-Free Transformers"
+    topics: [foundations, efficiency]
     authors: 'Yiping Ji<sup>*</sup>, <strong>Mahalakshmi Sabanayagam</strong><sup>*</sup>, Peyman Moghadam, Hemanth Saratchandran, Simon Lucey'
     venues:
       - label: "NeurIPS 2026"
@@ -17,6 +18,7 @@ publications:
 
   - year: 2026
     title: "Robustness Certificates for Neural Networks against Data Poisoning and Evasion Attacks"
+    topics: [ai-safety]
     authors: 'Sara Taheri, <strong>Mahalakshmi Sabanayagam</strong>, Debarghya Ghoshdastidar, Majid Zamani'
     venues:
       - label: "IEEE OJCS 2026"
@@ -28,6 +30,7 @@ publications:
 
   - year: 2026
     title: "Exact Certification of Neural Networks and Partition Aggregation Ensembles against Label Poisoning"
+    topics: [ai-safety]
     authors: 'Ajinkya Mohgaonkar, Lukas Gosch, <strong>Mahalakshmi Sabanayagam</strong>, Debarghya Ghoshdastidar, Stephan Günnemann'
     venues:
       - label: "Trustworthy AI @ ICLR 2026"
@@ -44,6 +47,7 @@ publications:
 
   - year: 2025
     title: "Exact Certification of (Graph) Neural Networks Against Label Poisoning"
+    topics: [foundations, ai-safety]
     authors: '<strong>Mahalakshmi Sabanayagam</strong><sup>*</sup>, Lukas Gosch<sup>*</sup>, Stephan Günnemann, Debarghya Ghoshdastidar'
     venues:
       - label: "ICLR 2025"
@@ -69,6 +73,7 @@ publications:
 
   - year: 2025
     title: "Provable Robustness of (Graph) Neural Networks Against Data Poisoning and Backdoors"
+    topics: [foundations, ai-safety]
     authors: 'Lukas Gosch<sup>*</sup>, <strong>Mahalakshmi Sabanayagam</strong><sup>*</sup>, Debarghya Ghoshdastidar, Stephan Günnemann'
     venues:
       - label: "TMLR 2025"
@@ -91,6 +96,7 @@ publications:
 
   - year: 2024
     title: "Kernels, Data & Physics"
+    topics: [foundations]
     authors: 'Francesco Cagnetta, Deborah Oliveira, <strong>Mahalakshmi Sabanayagam</strong>, Nikolaos Tsilivis, Julia Kempe'
     venues:
       - label: "JSTAT 2024"
@@ -102,6 +108,7 @@ publications:
 
   - year: 2024
     title: "Robust Features Inference: A Test-time Defense using Spectral Projections"
+    topics: [foundations, ai-safety]
     authors: 'Anurag Singh<sup>*</sup>, <strong>Mahalakshmi Sabanayagam</strong><sup>*</sup>, Krikamol Muandet, Debarghya Ghoshdastidar'
     venues:
       - label: "TMLR 2024"
@@ -118,6 +125,7 @@ publications:
 
   - year: 2023
     title: "Unveiling the Hessian's Connection to the Decision Boundary"
+    topics: [foundations]
     authors: '<strong>Mahalakshmi Sabanayagam</strong>, Freya Behrens, Urte Adomaityte, Anna Dawid'
     venues:
       - label: "M3L @ NeurIPS 2023"
@@ -135,6 +143,7 @@ publications:
 
   - year: 2023
     title: "Analysis of Convolutions, Non-linearity and Depth in Graph Neural Networks using Neural Tangent Kernel"
+    topics: [foundations, spectral-graph-theory]
     authors: '<strong>Mahalakshmi Sabanayagam</strong>, Pascal Esser, Debarghya Ghoshdastidar'
     venues:
       - label: "TMLR 2023"
@@ -152,6 +161,7 @@ publications:
 
   - year: 2023
     title: "Improved Representation Learning Through Tensorized Autoencoders"
+    topics: [foundations, efficiency]
     authors: 'Pascal Esser<sup>*</sup>, Satyaki Mukherjee<sup>*</sup>, <strong>Mahalakshmi Sabanayagam</strong><sup>*</sup>, Debarghya Ghoshdastidar'
     venues:
       - label: "AISTATS 2023"
@@ -168,6 +178,7 @@ publications:
 
   - year: 2022
     title: "Analysis of Graph Convolutional Networks using Neural Tangent Kernels"
+    topics: [foundations, spectral-graph-theory]
     authors: '<strong>Mahalakshmi Sabanayagam</strong>, Pascal Esser, Debarghya Ghoshdastidar'
     venues:
       - label: "MLG @ ECML PKDD 2022"
@@ -181,6 +192,7 @@ publications:
 
   - year: 2022
     title: "Graphon based Clustering and Testing of Networks: Algorithms and Theory"
+    topics: [spectral-graph-theory]
     authors: '<strong>Mahalakshmi Sabanayagam</strong>, Leena Chennuru Vankadara, Debarghya Ghoshdastidar'
     venues:
       - label: "ICLR 2022"
@@ -223,6 +235,7 @@ publications:
 preprints:
 
   - title: "Exact Generalisation Error Exposes Benchmarks Skew Graph Neural Networks Success (or Failure)"
+    topics: [foundations, spectral-graph-theory]
     authors: 'Nil Ayday, <strong>Mahalakshmi Sabanayagam</strong>, Debarghya Ghoshdastidar'
     links:
       - label: "Paper"
@@ -230,6 +243,7 @@ preprints:
         icon: "fas fa-file-alt"
 
   - title: "Generalization Certificates for Adversarially Robust Bayesian Linear Regression"
+    topics: [foundations, ai-safety]
     authors: '<strong>Mahalakshmi Sabanayagam</strong>, Russell Tsuchida, Cheng Soon Ong, Debarghya Ghoshdastidar'
     links:
       - label: "Paper"
