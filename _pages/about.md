@@ -1,25 +1,41 @@
 ---
 permalink: /
 title: ""
-excerpt: "About me"
+excerpt: "Research on how neural networks learn and how theory can guide safer and more efficient foundation models."
 author_profile: true
 redirect_from: 
   - /about/
   - /about.html
 ---
 
-I am a Research Fellow (CommBank AI Scholar) at Australian Institute for Machine Learning, Adelaide University working with [Prof. Simon Lucey](https://researchers.adelaide.edu.au/profile/simon.lucey). I did my doctorate in Machine Learning theory advised by [Prof. Debarghya Ghoshdastidar](https://www.in.tum.de/tfai/people/debarghya-ghoshdastidar/) at the [Theoretical Foundations of Artificial Intelligence](https://www.in.tum.de/tfai/home/) group, Technical University of Munich.
+I am a Research Fellow and CommBank AI Scholar at the Australian Institute for Machine Learning, Adelaide University, where I work with [Simon Lucey](https://researchers.adelaide.edu.au/profile/simon.lucey).
 
-My research focuses on the foundations of deep learning, with an emphasis on (i) understanding what deep neural networks learn, and (ii) characterizing the robustness of their predictions to adversarial corruptions of the data. Methodologically, I draw on statistical learning theory and kernel views of deep networks to obtain tractable analyses and transferable insights. I am also interested in learning on graphs.
+<div class="research-focus" role="group" aria-labelledby="research-focus-label" tabindex="0"
+style="border: 2px solid #b6b8b6; border-radius: 12px; padding: 10px;">
+  <strong id="research-focus-label">Research Focus:</strong> Learning theory, Optimization, Learning dynamics, AI Safety, Foundation models, Spectral graph theory
+</div>
 
-Before my PhD, I did Masters of Science in Informatics at [Technical University of Munich](https://www.in.tum.de/en/for-prospective-students/masters-programs/informatics/) and bachelors in Computer Science & Engineering from [National Institute of Technology, Trichy, India](https://www.nitt.edu/).
-Between my undergraduate and graduate studies, I spent a little over 3 years at [Adobe Systems, India](https://www.adobe.com/) as a Computer Scientist.
 
-**Research Interests**
+## Research
+
+My research asks **how architecture and optimization shape what neural networks learn**. I study which features emerge during training and what structure overparameterized networks learn at convergence. I use these insights to guide the design of safer and more efficient foundation models.
+
+* **Foundations.** I use infinite width neural networks and deep linear networks to study how features emerge during training and what solutions are picked at convergence [[1](https://arxiv.org/abs/2610.04249), [2](https://arxiv.org/pdf/2210.09809), [3](https://arxiv.org/pdf/2212.01046.pdf)].
+* **AI Safety.** I develop robustness certificates against corruption of training data and study how to unlearn (remove targeted information) effectively from a trained model [[1](https://arxiv.org/pdf/2412.00537), [2](https://arxiv.org/pdf/2407.10867), [3](https://arxiv.org/pdf/2604.11416), [4](https://arxiv.org/pdf/2612.05678)].
+* **Efficiency.** I study how architectural choices affect generalization and the cost of deploying models [[1](https://arxiv.org/pdf/2605.25880), [2](https://arxiv.org/pdf/2210.09809)].
+* **Spectral Graph Theory.** I investigate graph learning problems and graphon estimation through spectral graph theory [[1](https://arxiv.org/pdf/2110.02722), [2](https://arxiv.org/pdf/2612.04772)].
+
+[All publications]({{ '/publications/' | relative_url }})
+
+## Background
+
+I completed my PhD in machine learning theory at the Technical University of Munich, where I was advised by [Debarghya Ghoshdastidar](https://www.in.tum.de/tfai/people/debarghya-ghoshdastidar/) in the [Theoretical Foundations of Artificial Intelligence group](https://www.in.tum.de/tfai/home/). I also earned an MSc in Informatics at [TU Munich](https://www.in.tum.de/en/for-prospective-students/masters-programs/informatics/) and a bachelor's degree in Computer Science and Engineering at [NIT Trichy](https://www.nitt.edu/). Between my undergraduate and graduate studies, I spent just over three years as a Computer Scientist at [Adobe Systems in India](https://www.adobe.com/).
+
+<!-- **Research Interests**
 * Deep learning theory: generalization, kernel limits, gaussian processes probabilistic models
 * Adversarial robustness
 * Machine learning on graphs
-* Statistical learning theory
+* Statistical learning theory -->
 
 **Recent News**
 
