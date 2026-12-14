@@ -234,6 +234,22 @@ publications:
 
 preprints:
 
+  - title: "Low Frequencies Are the Key: Spectral Graphon Estimation"
+    topics: [spectral-graph-theory]
+    authors: '<strong>Mahalakshmi Sabanayagam</strong>, Suk Yee Yong, Asiri Wijesinghe, Cheng Soon Ong, Sevvandi Kandanaarachchi'
+    links:
+      - label: "Paper"
+        url: "https://arxiv.org/pdf/2612.04772"
+        icon: "fas fa-file-alt"
+
+  - title: "SCULPT: Selective Class Unlearning with Layerwise Projection Transformations"
+    topics: [ai-safety]
+    authors: 'Mahdieh Mirmahdi*,<strong>Mahalakshmi Sabanayagam*</strong>, Hemanth Saratchandran, Simon Lucey'
+    links:
+      - label: "Paper"
+        url: "https://arxiv.org/pdf/2612.05678"
+        icon: "fas fa-file-alt"
+
   - title: "Optimizer Geometry Sets the Pace: Spectral Learning Dynamics in Matrix Factorization"
     topics: [foundations]
     authors: '<strong>Mahalakshmi Sabanayagam</strong>, Simon Lucey'
